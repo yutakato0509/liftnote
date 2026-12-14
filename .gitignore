@@ -7,7 +7,6 @@
 !vercel.json
 !manifest.json
 !service-worker.js
-!CLAUDE.md
 !_redirects
 !README.md
 !wrangler.toml
@@ -17,3 +16,6 @@
 !icons/*.png
 !icons/*.svg
 !robots.txt
+
+# Local Netlify folder
+.netlify
